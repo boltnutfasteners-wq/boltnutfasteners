@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store | Bolt Nut Fasteners</title>
+<meta name="description" content="Bolt Nut Fasteners — dealer of all kinds of bolts & nuts. Hexagon, flange, allen, anchor bolts, CSK screws, shoulder bolts, dowel Pins & Key Rods.">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+/* ── Marquee / Ticker ─────────────────────────────────────── */
+.brands-section{
+  margin:40px 0 10px;
+}
+.brands-section h2{
+  color:#fff;
+  font-size:1.6rem;
+  margin-bottom:6px;
+}
+.brands-section .sub{
+  color:rgba(255,255,255,0.55);
+  font-size:.92rem;
+  margin-bottom:28px;
+}
+
+.marquee-wrapper{
+  position:relative;
+  overflow:hidden;
+  width:100%;
+  padding:18px 0;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.12);
+  border-radius:16px;
+}
+
+/* fade edges */
+.marquee-wrapper::before,
+.marquee-wrapper::after{
+  content:'';
+  position:absolute;
+  top:0;bottom:0;width:100px;z-index:2;pointer-events:none;
+}
+.marquee-wrapper::before{
+  left:0;
+  background:linear-gradient(to right,rgba(37,60,128,1),rgba(37,60,128,0));
+}
+.marquee-wrapper::after{
+  right:0;
+  background:linear-gradient(to left,rgba(37,60,128,1),rgba(37,60,128,0));
+}
+
+.marquee-track{
+  display:flex;
+  align-items:center;
+  gap:60px;
+  width:max-content;
+  animation:marquee-scroll 18s linear infinite;
+}
+.marquee-track:hover{
+  animation-play-state:paused;
+}
+
+@keyframes marquee-scroll{
+  0%  { transform:translateX(0); }
+  100%{ transform:translateX(-50%); }
+}
+
+.marquee-item{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#fff;
+  border-radius:14px;
+  padding:14px 28px;
+  min-width:170px;
+  height:90px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.25);
+  transition:transform .25s ease, box-shadow .25s ease;
+  flex-shrink:0;
+}
+.marquee-item:hover{
+  transform:scale(1.08) translateY(-3px);
+  box-shadow:0 10px 32px rgba(0,0,0,0.35);
+}
+.marquee-item img{
+  max-width:130px;
+  max-height:62px;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  display:block;
+}
+
+/* ── Store intro text ─────────────────────────────────────── */
+.intro{ margin-bottom:10px; }
+
+</style>
+</head>
+<body>
+<header class="site"><div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" alt="BNF Logo" class="logo-img">
+      <span>Bolt Nut Fasteners<small>Bolts &amp; Nuts Dealer</small></span>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="store.html" class="active">Store</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta" data-auth-cta></div>
+    <button class="hamburger" aria-label="Menu">&#9776;</button>
+  </div></header>
+
+  <div class="container">
+    <section class="section">
+      <h2>Our Store</h2>
+      <p class="lead intro">Explore the products &amp; brands we stock. Authorised TVS bolt &amp; nut dealer serving Chennai since decades.</p>
+
+      <!-- ── Product Cards ──────────────────────────────────── -->
+      <div class="grid">
+        
+
+        <div class="card">
+          <img src="images/hexbolts.jpg" alt="Hexagon Bolts" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Hexagon Bolts</h3>
+            <p>Six-sided head bolts paired with hex nuts — the workhorse fastener for structural and machine assembly. Offered in TVS high-tensile grades.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        
+
+        <div class="card">
+          <img src="images/calar.png" alt="Flange Bolts & Nuts" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Flange Bolts &amp; Nuts</h3>
+            <p>Built-in flange spreads clamping load and resists vibration loosening, eliminating the need for a separate washer.</p>
+          <!-- <a class="btn btn-ghost" href="products/flange-bolts.html">View product</a> -->
+        </div>
+        </div>
+        <div class="card">
+          <img src="images/alen-bolts.jpg" alt="Allen Bolts" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Allen Bolts</h3>
+            <p>Socket head cap screws driven by hex keys — high strength in compact spaces, ideal for precision machinery.</p>
+          <!-- <a class="btn btn-ghost" href="products/alen-bolts.html">View product</a> -->
+        </div>
+        </div>
+        <div class="card">
+          <img src="images/anchor-bolts.png" alt="Anchor Bolts" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Anchor Bolts</h3>
+            <p>Heavy-duty concrete and masonry anchors for fixing machines, railings and steel structures securely.</p>
+          <!-- <a class="btn btn-ghost" href="products/anchor-bolts.html">View product</a> -->
+        </div>
+        </div>
+
+        <div class="card">
+          <img src="images/csk-screws.png" alt="CSK Screws & Button Heads" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>CSK Screws & Button Heads</h3>
+            <p>Countersunk (CSK) head screws that sit flush with the surface for a clean finish. Phillips, slotted and socket drives available</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/shoulder-bolt.png" alt="Shoulder Bolts" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Shoulder Bolts</h3>
+            <p>Precision shoulder screws (stripper bolts) providing a smooth bearing surface for moving parts, pulleys and bushings.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/dowel-pin.jpg" alt="dowel Pins & Key Rods" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>dowel Pins & Key Rods</h3>
+            <p>Hardened, ground cylindrical pins used to precisely align and locate mating components in tooling and machinery.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/circlips.jpg" alt="Dowel pins " loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Circlips</h3>
+            <p>Spring-steel retaining rings (internal & external) that hold components onto shafts or inside bores. Available in metric and inch sizes.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/al.png" alt="Allen" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Allen Keys & Low Head Allens</h3>
+            <p>Premium Allen Keys and Low Head Allen Bolts designed for precision fastening and reliable performance. Engineered for durability.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/nc.png" alt="Hexagon Nuts" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Hexagon Nuts, Nylock Nuts, Flange Nuts, Lock Nuts, weild Nuts, Heavy Duty Flange Nuts</h3>
+            <p>Premium Nuts engineered for secure load distribution and enhanced fastening performance. Ideal for automotive, industrial, and machinery applications, offering durability, reliability, and long-lasting protection.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/washer.png" alt="Spring Washers, Plate Square, Square Washers, Norlock Washers" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Spring Washers, Plate Square, Square Washers, Norlock Washers</h3>
+            <p>Premium Washers engineered for secure load distribution and enhanced fastening performance. Ideal for automotive, industrial, and machinery applications, offering durability, reliability, and long-lasting protection.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+
+
+        <div class="card">
+          <img src="images/inches.png" alt="Hexagon Bolt & Allen BOlts BSF, UNF, UNC, BSW[5/16, 3/8, 7/16, 9/16, 1/2, 3/4]" loading="lazy">
+          <div class="body">
+            <span class="badge">TVS Brand</span>
+            <h3>Hexagon Bolt & Allen BOlts BSF, UNF, UNC, BSW[5/16, 3/8, 7/16, 9/16, 1/2, 3/4]</h3>
+            <p>Six-sided head bolts and Allen Caps paired with hex nuts — the workhorse fastener for structural and machine assembly. Offered in TVS high-tensile grades.</p>
+            <!-- <a class="btn btn-ghost" href="products/hexagon-bolts.html">View product</a> -->
+          </div>
+        </div>
+      </div>
+
+      
+      <!-- ── Brands Marquee ─────────────────────────────────── -->
+      <div class="brands-section">
+      
+        <h2>Brands We Deals In</h2>
+        <!-- <p class="sub">Hover to pause • Scroll runs infinitely</p> -->
+        <break>
+        <div class="marquee-wrapper">
+          <div class="marquee-track" id="marqueeTrack">
+
+            <!-- Set 1 (original) -->
+            <div class="marquee-item">
+              <img src="images/brand-tvs-oval.png" alt="TVS Sundaram Fasteners">
+            </div>
+            <div class="marquee-item">
+              <img src="images/fischer.jpg" alt="TVS Hex Brand">
+            </div>
+            <div class="marquee-item">
+              <img src="images/brand-atul.png" alt="Atul Fasteners">
+            </div>
+            <div class="marquee-item">
+              <img src="images/brand-unbrako.png" alt="Unbrako">
+            </div>
+
+            <!-- Set 2 — exact duplicate for seamless infinite loop -->
+            <div class="marquee-item">
+              <img src="images/brand-tvs-oval.png" alt="TVS Sundaram Fasteners">
+            </div>
+            <div class="marquee-item">
+              <img src="images/fischer.jpg" alt="TVS Hex Brand">
+            </div>
+            <div class="marquee-item">
+              <img src="images/brand-atul.png" alt="Atul Fasteners">
+            </div>
+            <div class="marquee-item">
+              <img src="images/brand-unbrako.png" alt="Unbrako">
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <!-- end brands -->
+
+    </section>
+  </div>
+
+<footer class="site"><div class="container">
+    <div class="cols">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+          <img src="images/logo.jpg" alt="BNF Logo" style="width:56px;height:56px;border-radius:10px;object-fit:cover;border:2px solid rgba(255,255,255,0.2)">
+          <h4 style="margin-bottom:0">Bolt Nut Fasteners</h4>
+        </div>
+        <p style="color:rgba(255,255,255,0.5)">Authorised dealer of all kinds of bolt &amp; nut brands (TVS). Quality fasteners for industry and construction.</p>
+      </div>
+      <div><h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="store.html">Store</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div><h4>Branches</h4>
+        <a>No.31, Jones Street, Parrys, Broadway, Chennai-600001</a>
+        <a>New No.31, Old No.24/A, MTH Road, Mannurpet, Chennai-600050</a>
+      </div>
+      <div><h4>Follow Us</h4>
+        <a href="https://instagram.com/" target="_blank">Instagram</a>
+        <a href="https://facebook.com/" target="_blank">Facebook</a>
+        <a href="https://wa.me/message/ONHADAV3BBUFJ1" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+    <div class="copy">© Desgined By IRFAN AHAMED From KSN TechZone India.</div>
+  </div></footer>
+
+<script src="js/main.js"></script>
+<!-- store-three.js intentionally removed (3D animation replaced) -->
+</body>
+</html>
